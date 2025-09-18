@@ -1,4 +1,4 @@
-module github.com/lyb88999/go-clac
+module github.com/lyb88999/go-calc
 
 go 1.24.0
 
