@@ -1,0 +1,36 @@
+# IDE 配置文件
+.idea/
+.vscode/
+*.iml
+
+# Go 编译文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 依赖目录
+/vendor/
+
+# Go workspace 文件
+go.work
+go.work.sum
+
+# 环境变量文件
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# 测试覆盖率
+*.coverprofile
+coverage.txt
+coverage.html
